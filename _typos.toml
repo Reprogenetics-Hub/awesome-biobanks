@@ -1,0 +1,13 @@
+
+[default.extend-words]
+EHR = "EHR"  # electronic health record
+# words that should not be corrected
+
+
+[default.extend-identifiers]
+MoBa = "MoBa"  # Norwegian Mother, Father and Child Cohort
+
+[files]
+extend-exclude = [
+    ".gitignore",
+]
